@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Email Submit</title>
+  <script>
+    function sendWelcomeMessage() {
+      var email = document.getElementById("email").value;
+      if (email) {
+        alert("Welcome! Thank you for joining us, " + email);
+        // Optionally clear the field
+        document.getElementById("email").value = "";
+      } else {
+        alert("Please enter a valid email address.");
+      }
+    }
+  </script>
+</head>
+<body>
+
+  <h2>Subscribe to Our Property Updates</h2>
+  <input type="email" id="email" placeholder="Enter your email" required>
+  <button onclick="sendWelcomeMessage()">Submit</button>
+
+</body>
+</html>

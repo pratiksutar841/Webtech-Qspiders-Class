@@ -1,0 +1,7 @@
+mkdir real-estate-api
+cd real-estate-api
+npm init -y
+
+
+install
+-->npm install express cors
